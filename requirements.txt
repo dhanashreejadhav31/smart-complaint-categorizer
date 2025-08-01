@@ -1,0 +1,6 @@
+flask
+flask-sqlalchemy
+scikit-learn
+nltk
+pandas
+python-dotenv
